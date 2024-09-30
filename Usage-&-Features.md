@@ -22,11 +22,17 @@
 ### Telegram Integration
 - Sends notifications to a Telegram chat when new devices are found.
 
+
 ### Log Format
 #### Every detected MAC Address receives an 
 - individual number, 001, 002...
 - Time stamp - DD HHMM MONTH - 03 1024 SEP
 - MAC Address
 - Detected Name
+
 #### Example: 
+- 001 03 1013 SEP 6X:55:44:3X:2X:11 [TV] Samsung 6 Series (55)
+- 002 03 1013 SEP 1X:22:33:4X:5X:66 MSI
+- 001 03 1024 SEP 1X:22:33:4X:5X:66 MSI
 - 002 03 1024 SEP 6X:55:44:3X:2X:11 [TV] Samsung 6 Series (55)
+
