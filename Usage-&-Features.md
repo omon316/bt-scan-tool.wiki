@@ -23,7 +23,7 @@
 - Sends notifications to a Telegram chat when new devices are found.
 
 ### Log Format
-- Every detected MAC Address receives an 
+#### Every detected MAC Address receives an 
 - individual number, 001, 002...
 - Time stamp - DD HHMM MONTH - 03 1024 SEP
 - MAC Address
